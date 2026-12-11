@@ -159,21 +159,25 @@ const COMPRAS = [
   { id: "p73", desc: "Faturas Claro outubro e novembro (12/11)", parcelas: 1, valor: 197.77, primeiraFatura: {m:12,y:2026} },
   { id: "p74", desc: "Viviane Paz de Borba - InfinitePay (12/11)", parcelas: 1, valor: 329.80, primeiraFatura: {m:12,y:2026} },
   { id: "p75", desc: "Academia Bem X Estar (mensalidade 12/11)", parcelas: 1, valor: 160.00, primeiraFatura: {m:12,y:2026} },
-  { id: "p76", desc: "Mabili Fit (12/11)", parcelas: 1, valor: 279.80, primeiraFatura: {m:12,y:2026} },
+  { id: "p76", desc: "Mabili Fit - 63152609 Diego (12/11)", parcelas: 1, valor: 279.80, primeiraFatura: {m:12,y:2026} },
   { id: "p77", desc: "Zara - roupas Filippo (13/11)", parcelas: 5, valor: 154.40, primeiraFatura: {m:12,y:2026} },
   { id: "p78", desc: "Mini Kalzone (14/11)", parcelas: 1, valor: 28.50, primeiraFatura: {m:12,y:2026} },
   { id: "p79", desc: "Farmácia Cachoeirinha 9 - Kinder e dinossauro (13/11)", parcelas: 1, valor: 72.38, primeiraFatura: {m:12,y:2026} },
-  { id: "p80", desc: "Presente Mayara (14/11)", parcelas: 6, valor: 166.50, primeiraFatura: {m:12,y:2026} },
-  { id: "p81", desc: "Condomínio (15/11)", parcelas: 3, valor: 179.40, primeiraFatura: {m:12,y:2026} },
-  { id: "p82", desc: "Crocs Filippo (17/11)", parcelas: 2, valor: 44.95, primeiraFatura: {m:12,y:2026} },
+  { id: "p80", desc: "Presente Mayara - On Sportswear (14/11)", parcelas: 6, valor: 166.50, primeiraFatura: {m:12,y:2026} },
+  { id: "p81", desc: "Condomínio - MP*Calmed (15/11)", parcelas: 3, valor: 179.40, primeiraFatura: {m:12,y:2026} },
+  { id: "p82", desc: "Crocs Filippo - Renner (17/11)", parcelas: 2, valor: 44.95, primeiraFatura: {m:12,y:2026} },
   { id: "p83", desc: "Himeji Sushi - Laranjinha (18/11)", parcelas: 1, valor: 283.09, primeiraFatura: {m:12,y:2026} },
   { id: "p84", desc: "Filipe Goettens da Silva - InfinitePay (21/11)", parcelas: 3, valor: 116.67, primeiraFatura: {m:12,y:2026} },
-  { id: "adj5", desc: "Ajuste p/ bater com despesas futuras oficiais da fatura de nov (R$4.576,87) - provável parcela de anuidade ou centavos, a refinar na fatura de dez", parcelas: 1, valor: -24.55, primeiraFatura: {m:12,y:2026} },
+  { id: "p85", desc: "MP*Calmed Distribuidora (19/11) - confirmar o que foi", parcelas: 4, valor: 122.61, primeiraFatura: {m:12,y:2026} },
+  { id: "p86", desc: "Anuidade cartão Marcos 1/12 (novo ciclo, cobrada mês a mês)", parcelas: 1, valor: 58.00, primeiraFatura: {m:12,y:2026} },
+  { id: "p87", desc: "Desconto anuidade 50% (08/12)", parcelas: 1, valor: -29.00, primeiraFatura: {m:12,y:2026} },
+  { id: "adj6", desc: "Centavos de arredondamento das parcelas na fatura de dez", parcelas: 1, valor: -0.02, primeiraFatura: {m:12,y:2026} },
+  { id: "adj7", desc: "Centavos das parcelas futuras p/ bater com despesas futuras oficiais (R$4.684,56)", parcelas: 1, valor: -0.07, primeiraFatura: {m:1,y:2027} },
   { id: "c1", desc: "Estorno 2 parcelas da cadeira (18/09) - fatura nov", parcelas: 1, valor: -209.20, primeiraFatura: {m:11,y:2026} },
 ];
 
 const RECORRENTES = [
-  { id: "a1", desc: "Anuidade adicional (cartão Rafaela)", valor: 24.50, totalParcelas: 12, parcelaNaFaturaAncora: 7, faturaAncora: {m:7,y:2026} },
+  { id: "a1", desc: "Anuidade adicional (cartão Rafaela)", valor: 24.50, totalParcelas: 11, parcelaNaFaturaAncora: 7, faturaAncora: {m:7,y:2026} },
   { id: "a2", desc: "Anuidade (cartão Marcos)", valor: 49.00, totalParcelas: 12, parcelaNaFaturaAncora: 8, faturaAncora: {m:7,y:2026} },
 ];
 
@@ -187,6 +191,7 @@ const FATURAS_PAGAS = [
   { m: 9, y: 2026 },
   { m: 10, y: 2026 },
   { m: 11, y: 2026 },
+  { m: 12, y: 2026 },
 ];
 
 function isFaturaPaga(mes, ano) {
